@@ -9,5 +9,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-ior-throughput-peak",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
