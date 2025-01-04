@@ -53,5 +53,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-nvme-ior-latency-tail",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
