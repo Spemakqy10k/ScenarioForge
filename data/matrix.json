@@ -86,5 +86,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-ceph-rbd-mdtest-baseline",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
