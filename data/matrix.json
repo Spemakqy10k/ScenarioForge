@@ -152,5 +152,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-raid6-warp-mixed-rw",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
