@@ -119,5 +119,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-ior-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
