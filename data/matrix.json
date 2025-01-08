@@ -108,5 +108,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-warp-latency-tail",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
