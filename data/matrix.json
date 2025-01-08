@@ -163,5 +163,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-iscsi-fio-throughput-peak",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
