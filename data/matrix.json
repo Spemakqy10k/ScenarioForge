@@ -141,5 +141,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-raid6-mdtest-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
