@@ -218,5 +218,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "mdraid0-iscsi-mdtest-throughput-peak",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
