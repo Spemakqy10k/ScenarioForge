@@ -207,5 +207,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-ior-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
