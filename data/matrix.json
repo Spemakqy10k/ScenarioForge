@@ -251,5 +251,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-nvme-ior-saturation",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
