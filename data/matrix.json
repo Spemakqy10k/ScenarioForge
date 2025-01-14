@@ -328,5 +328,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "ext4-raid6-mdtest-baseline",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
