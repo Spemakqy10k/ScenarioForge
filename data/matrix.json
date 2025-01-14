@@ -273,5 +273,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "mdraid0-raid6-ior-smoke",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
