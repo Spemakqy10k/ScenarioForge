@@ -306,5 +306,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-raid6-fio-smoke",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
