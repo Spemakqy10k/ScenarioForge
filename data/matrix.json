@@ -317,5 +317,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-elbencho-cold-cache-alt",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
