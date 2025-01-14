@@ -284,5 +284,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-iscsi-warp-mixed-rw",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
