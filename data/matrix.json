@@ -383,5 +383,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-mdtest-mixed-rw",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
