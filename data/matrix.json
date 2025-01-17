@@ -394,5 +394,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-raid6-fio-mixed-rw",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
