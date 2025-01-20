@@ -449,5 +449,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "btrfs-ceph-rbd-warp-baseline",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": null
   }
 ]
