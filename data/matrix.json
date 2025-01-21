@@ -471,5 +471,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "nvme-vdisk-qcow2-warp-saturation",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
