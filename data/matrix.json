@@ -460,5 +460,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "zfs-raid6-mdtest-throughput-peak",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
