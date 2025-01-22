@@ -504,5 +504,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-iscsi-elbencho-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
