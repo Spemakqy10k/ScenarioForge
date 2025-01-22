@@ -482,5 +482,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-nvme-mdtest-throughput-peak",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
