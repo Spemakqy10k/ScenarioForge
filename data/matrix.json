@@ -636,5 +636,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-iscsi-ior-mixed-rw",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
