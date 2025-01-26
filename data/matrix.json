@@ -647,5 +647,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-nvme-warp-throughput-peak",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
