@@ -691,5 +691,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "zfs-vdisk-qcow2-ior-saturation",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
