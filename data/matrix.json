@@ -724,5 +724,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "xfs-nvme-ior-smoke",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
