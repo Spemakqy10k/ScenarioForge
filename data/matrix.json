@@ -713,5 +713,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-ceph-rbd-warp-smoke",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
