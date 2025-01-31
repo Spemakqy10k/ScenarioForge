@@ -768,5 +768,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "xfs-iscsi-fio-throughput-peak",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
