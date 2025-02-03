@@ -834,5 +834,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-fio-cold-cache",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
