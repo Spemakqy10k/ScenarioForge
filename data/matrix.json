@@ -801,5 +801,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "nvme-vdisk-qcow2-ior-smoke",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
