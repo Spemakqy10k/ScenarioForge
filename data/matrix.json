@@ -823,5 +823,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "btrfs-nvme-mdtest-saturation",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "saturation",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
