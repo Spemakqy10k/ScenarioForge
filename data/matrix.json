@@ -867,5 +867,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-nvme-warp-latency-tail",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
