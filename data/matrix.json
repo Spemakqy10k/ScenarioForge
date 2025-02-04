@@ -856,5 +856,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-iscsi-warp-smoke",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "s3-ceph"
   }
 ]
