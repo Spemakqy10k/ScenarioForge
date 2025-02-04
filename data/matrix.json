@@ -878,5 +878,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-elbencho-baseline",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
