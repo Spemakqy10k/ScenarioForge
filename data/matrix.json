@@ -922,5 +922,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "zfs-ceph-rbd-fio-throughput-peak",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
