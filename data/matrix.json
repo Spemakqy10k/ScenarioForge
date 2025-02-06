@@ -933,5 +933,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-nvme-ior-smoke",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
