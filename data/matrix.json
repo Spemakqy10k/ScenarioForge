@@ -944,5 +944,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-nvme-warp-baseline",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
