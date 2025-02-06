@@ -911,5 +911,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-fio-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
