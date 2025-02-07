@@ -999,5 +999,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-mdtest-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
