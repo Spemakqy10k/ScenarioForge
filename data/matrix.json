@@ -988,5 +988,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "xfs-raid6-ior-mixed-rw",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
