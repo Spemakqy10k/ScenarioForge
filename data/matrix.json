@@ -1010,5 +1010,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-raid6-elbencho-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
