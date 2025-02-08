@@ -1021,5 +1021,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-iscsi-mdtest-cold-cache",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
