@@ -1043,5 +1043,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-iscsi-warp-latency-tail",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
