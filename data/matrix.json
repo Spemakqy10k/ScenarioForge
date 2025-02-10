@@ -1065,5 +1065,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-raid6-fio-latency-tail",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
