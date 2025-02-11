@@ -1098,5 +1098,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-mdtest-mixed-rw",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
