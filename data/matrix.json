@@ -1109,5 +1109,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "xfs-nvme-elbencho-cold-cache",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
