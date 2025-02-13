@@ -1164,5 +1164,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-iscsi-mdtest-smoke",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
