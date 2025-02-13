@@ -1175,5 +1175,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-raid6-warp-mixed-rw",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
