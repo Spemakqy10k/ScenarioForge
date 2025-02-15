@@ -1197,5 +1197,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-iscsi-elbencho-cold-cache",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
