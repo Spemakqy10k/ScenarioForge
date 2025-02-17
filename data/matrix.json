@@ -1252,5 +1252,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-raid6-elbencho-throughput-peak-v2",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
