@@ -1241,5 +1241,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-mdtest-latency-tail",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
