@@ -1285,5 +1285,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-iscsi-ior-latency-tail",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
