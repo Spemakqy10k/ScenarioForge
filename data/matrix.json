@@ -1318,5 +1318,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "xfs-nvme-mdtest-cold-cache",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
