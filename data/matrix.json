@@ -1307,5 +1307,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-nvme-fio-smoke",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
