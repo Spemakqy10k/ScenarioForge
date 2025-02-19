@@ -1329,5 +1329,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "btrfs-ceph-rbd-mdtest-mixed-rw",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
