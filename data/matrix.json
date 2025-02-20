@@ -1362,5 +1362,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-iscsi-mdtest-latency-tail",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
