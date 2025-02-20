@@ -1395,5 +1395,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-nvme-fio-latency-tail",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
