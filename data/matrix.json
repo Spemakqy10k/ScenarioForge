@@ -1351,5 +1351,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-mdtest-mixed-rw",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
