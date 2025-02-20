@@ -1384,5 +1384,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-nvme-fio-baseline",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "baseline",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
