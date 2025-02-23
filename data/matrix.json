@@ -1417,5 +1417,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "btrfs-nvme-elbencho-baseline",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
