@@ -1428,5 +1428,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-elbencho-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-aws"
   }
 ]
