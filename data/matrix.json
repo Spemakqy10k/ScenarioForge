@@ -1450,5 +1450,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-raid6-fio-latency-tail-b",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
