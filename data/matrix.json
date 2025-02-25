@@ -1461,5 +1461,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-nvme-fio-mixed-rw",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
