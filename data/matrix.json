@@ -1439,5 +1439,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-ceph-rbd-fio-baseline-c",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
