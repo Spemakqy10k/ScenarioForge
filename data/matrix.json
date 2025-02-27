@@ -1505,5 +1505,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-raid6-elbencho-smoke",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
