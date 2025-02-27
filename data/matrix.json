@@ -1494,5 +1494,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-iscsi-ior-cold-cache",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
