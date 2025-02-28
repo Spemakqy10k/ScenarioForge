@@ -1571,5 +1571,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-fio-smoke",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
