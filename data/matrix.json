@@ -1593,5 +1593,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-ior-latency-tail",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
