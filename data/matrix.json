@@ -1615,5 +1615,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-nvme-warp-latency-tail",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
