@@ -1626,5 +1626,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-iscsi-fio-mixed-rw",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
