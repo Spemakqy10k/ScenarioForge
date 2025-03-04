@@ -1681,5 +1681,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-raid6-fio-saturation",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
