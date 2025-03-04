@@ -1692,5 +1692,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-ceph-rbd-elbencho-mixed-rw-c",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
