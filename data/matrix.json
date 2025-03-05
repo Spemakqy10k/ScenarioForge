@@ -1736,5 +1736,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-iscsi-warp-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
