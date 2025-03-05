@@ -1703,5 +1703,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-ceph-rbd-warp-baseline",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
