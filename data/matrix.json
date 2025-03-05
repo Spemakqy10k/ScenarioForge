@@ -1725,5 +1725,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-nvme-warp-baseline",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
