@@ -1769,5 +1769,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-iscsi-mdtest-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
