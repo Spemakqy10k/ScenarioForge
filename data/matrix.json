@@ -1747,5 +1747,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-ceph-rbd-mdtest-cold-cache",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
