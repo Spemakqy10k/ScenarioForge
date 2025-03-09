@@ -1802,5 +1802,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "nvme-raid6-warp-baseline",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
