@@ -1835,5 +1835,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-ceph-rbd-elbencho-saturation",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
