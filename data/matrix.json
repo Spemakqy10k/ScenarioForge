@@ -1813,5 +1813,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-nvme-warp-saturation",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "saturation",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
