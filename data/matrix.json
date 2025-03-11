@@ -1857,5 +1857,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-ior-baseline",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
