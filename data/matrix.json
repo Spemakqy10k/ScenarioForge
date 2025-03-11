@@ -1846,5 +1846,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-raid6-fio-latency-tail",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
