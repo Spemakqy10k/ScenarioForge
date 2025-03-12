@@ -1912,5 +1912,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "tmpfs-raid6-fio-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
