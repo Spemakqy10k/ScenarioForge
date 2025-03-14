@@ -1956,5 +1956,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-elbencho-cold-cache-x",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-aws"
   }
 ]
