@@ -2033,5 +2033,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-iscsi-warp-latency-tail",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
