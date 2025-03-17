@@ -2011,5 +2011,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-elbencho-mixed-rw",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
