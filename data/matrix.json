@@ -2000,5 +2000,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "ext4-vdisk-qcow2-ior-mixed-rw",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
