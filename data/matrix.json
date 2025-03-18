@@ -2055,5 +2055,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-raid6-fio-throughput-peak",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
