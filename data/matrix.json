@@ -2099,5 +2099,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-iscsi-ior-throughput-peak",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
