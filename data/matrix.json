@@ -2110,5 +2110,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "ext4-nvme-ior-throughput-peak",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "throughput",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
