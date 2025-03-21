@@ -2132,5 +2132,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-nvme-mdtest-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
