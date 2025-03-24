@@ -2143,5 +2143,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "ext4-iscsi-warp-saturation",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "saturation",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
