@@ -2209,5 +2209,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-nvme-elbencho-baseline",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
