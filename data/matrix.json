@@ -2275,5 +2275,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "xfs-ceph-rbd-mdtest-throughput-peak",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
