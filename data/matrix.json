@@ -2286,5 +2286,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-ceph-rbd-fio-smoke",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
