@@ -2242,5 +2242,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "xfs-nvme-elbencho-baseline",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
