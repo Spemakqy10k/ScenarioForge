@@ -2231,5 +2231,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-iscsi-warp-smoke",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
