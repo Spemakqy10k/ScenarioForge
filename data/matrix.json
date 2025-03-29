@@ -2341,5 +2341,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "nvme-nvme-elbencho-smoke",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
