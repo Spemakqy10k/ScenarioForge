@@ -2385,5 +2385,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-raid6-mdtest-smoke",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
