@@ -2363,5 +2363,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-raid6-warp-throughput-peak-b",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": null
   }
 ]
