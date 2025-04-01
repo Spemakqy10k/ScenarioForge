@@ -2418,5 +2418,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-raid6-warp-smoke",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
