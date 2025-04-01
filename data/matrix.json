@@ -2407,5 +2407,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-nvme-warp-baseline",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
