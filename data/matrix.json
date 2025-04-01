@@ -2429,5 +2429,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-iscsi-ior-latency-tail",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
