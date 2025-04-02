@@ -2451,5 +2451,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "zfs-iscsi-ior-baseline",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
