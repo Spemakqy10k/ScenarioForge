@@ -2462,5 +2462,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-raid6-elbencho-baseline",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
