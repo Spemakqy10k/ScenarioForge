@@ -2440,5 +2440,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-nvme-elbencho-throughput-peak",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
