@@ -2484,5 +2484,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-iscsi-warp-mixed-rw-b",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
