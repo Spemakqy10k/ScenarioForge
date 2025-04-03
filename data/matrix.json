@@ -2506,5 +2506,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-iscsi-warp-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
