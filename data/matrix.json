@@ -2517,5 +2517,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-iscsi-fio-latency-tail",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
