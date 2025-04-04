@@ -2572,5 +2572,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-iscsi-elbencho-cold-cache",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
