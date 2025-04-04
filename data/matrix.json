@@ -2561,5 +2561,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-iscsi-warp-cold-cache",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "cold",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
