@@ -2583,5 +2583,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-nvme-ior-smoke",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
