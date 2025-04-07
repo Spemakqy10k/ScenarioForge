@@ -2616,5 +2616,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-nvme-warp-mixed-rw",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
