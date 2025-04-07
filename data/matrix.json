@@ -2638,5 +2638,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-nvme-fio-saturation",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
