@@ -2605,5 +2605,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "btrfs-raid6-ior-latency-tail",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
