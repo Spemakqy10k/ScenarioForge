@@ -2671,5 +2671,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-iscsi-ior-throughput-peak",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "throughput",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
