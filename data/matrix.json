@@ -2759,5 +2759,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "ext4-iscsi-warp-smoke-alt",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
