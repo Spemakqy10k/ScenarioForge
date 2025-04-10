@@ -2770,5 +2770,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-ior-cold-cache-b",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
