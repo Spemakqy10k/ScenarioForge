@@ -2726,5 +2726,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "lustre-ceph-rbd-ior-throughput-peak",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
