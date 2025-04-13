@@ -2825,5 +2825,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-warp-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
