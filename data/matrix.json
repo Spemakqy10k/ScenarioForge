@@ -2858,5 +2858,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-nvme-fio-mixed-rw-alt",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
