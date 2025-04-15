@@ -2869,5 +2869,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-nvme-elbencho-smoke-r2",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
