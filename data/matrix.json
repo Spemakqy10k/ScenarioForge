@@ -2902,5 +2902,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "mdraid0-iscsi-mdtest-smoke",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
