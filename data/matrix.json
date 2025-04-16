@@ -2913,5 +2913,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-ior-smoke",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
