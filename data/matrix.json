@@ -2935,5 +2935,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-nvme-mdtest-smoke",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
