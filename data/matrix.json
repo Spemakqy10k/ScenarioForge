@@ -2880,5 +2880,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "mdraid0-nvme-mdtest-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
