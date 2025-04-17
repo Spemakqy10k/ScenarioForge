@@ -2946,5 +2946,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-elbencho-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
