@@ -3023,5 +3023,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "xfs-raid6-fio-mixed-rw",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
