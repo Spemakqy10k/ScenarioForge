@@ -2979,5 +2979,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-ceph-rbd-ior-baseline",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
