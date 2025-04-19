@@ -3034,5 +3034,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-nvme-mdtest-saturation",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "saturation",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
