@@ -3056,5 +3056,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-fio-latency-tail",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
