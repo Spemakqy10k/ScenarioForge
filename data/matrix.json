@@ -3089,5 +3089,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-nvme-fio-smoke",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
