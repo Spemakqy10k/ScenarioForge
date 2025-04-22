@@ -3100,5 +3100,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-nvme-elbencho-throughput-peak",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
