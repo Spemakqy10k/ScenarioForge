@@ -3144,5 +3144,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-ior-smoke-alt",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
