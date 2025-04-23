@@ -3122,5 +3122,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-mdtest-baseline",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
