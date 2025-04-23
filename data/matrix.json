@@ -3111,5 +3111,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "mdraid0-raid6-mdtest-smoke",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
