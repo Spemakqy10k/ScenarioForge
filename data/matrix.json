@@ -3177,5 +3177,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-fio-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
