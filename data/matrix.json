@@ -3210,5 +3210,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-nvme-mdtest-cold-cache",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
