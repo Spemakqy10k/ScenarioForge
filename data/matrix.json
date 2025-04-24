@@ -3166,5 +3166,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-raid6-mdtest-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
