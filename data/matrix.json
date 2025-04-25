@@ -3265,5 +3265,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-ceph-rbd-fio-saturation-c",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
