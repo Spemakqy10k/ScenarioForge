@@ -3232,5 +3232,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-nvme-ior-smoke",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
