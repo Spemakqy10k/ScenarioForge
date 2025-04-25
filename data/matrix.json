@@ -3254,5 +3254,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-ceph-rbd-elbencho-throughput-peak",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
