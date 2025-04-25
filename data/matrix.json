@@ -3243,5 +3243,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "nvme-iscsi-elbencho-baseline",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-aws"
   }
 ]
