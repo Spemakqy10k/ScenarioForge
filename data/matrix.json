@@ -3298,5 +3298,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-fio-baseline",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
