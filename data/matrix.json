@@ -3320,5 +3320,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-fio-smoke",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
