@@ -3331,5 +3331,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-ceph-rbd-elbencho-cold-cache-r2",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
