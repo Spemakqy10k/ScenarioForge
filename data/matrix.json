@@ -3353,5 +3353,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-fio-saturation",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
