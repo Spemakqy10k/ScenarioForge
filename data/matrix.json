@@ -3386,5 +3386,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "xfs-iscsi-elbencho-smoke",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
