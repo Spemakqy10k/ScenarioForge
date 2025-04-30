@@ -3375,5 +3375,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-raid6-mdtest-cold-cache-x",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
