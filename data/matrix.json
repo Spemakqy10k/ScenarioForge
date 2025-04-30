@@ -3408,5 +3408,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "btrfs-raid6-mdtest-latency-tail",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
