@@ -3364,5 +3364,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-iscsi-mdtest-throughput-peak",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
