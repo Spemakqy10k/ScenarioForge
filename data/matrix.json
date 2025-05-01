@@ -3419,5 +3419,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-iscsi-mdtest-cold-cache",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
