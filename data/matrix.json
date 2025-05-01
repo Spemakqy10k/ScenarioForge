@@ -3452,5 +3452,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-mdtest-smoke",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "s3-aws"
   }
 ]
