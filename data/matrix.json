@@ -3430,5 +3430,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-nvme-ior-smoke",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
