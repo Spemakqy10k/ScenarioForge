@@ -3496,5 +3496,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "lustre-ceph-rbd-ior-mixed-rw",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
