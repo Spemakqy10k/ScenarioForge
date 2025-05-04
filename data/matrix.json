@@ -3518,5 +3518,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-iscsi-warp-latency-tail-c",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
