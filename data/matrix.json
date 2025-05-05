@@ -3551,5 +3551,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-fio-throughput-peak-r2",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
