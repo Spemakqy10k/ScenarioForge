@@ -3584,5 +3584,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "mdraid0-raid6-mdtest-smoke-c",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
