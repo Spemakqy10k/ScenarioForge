@@ -3617,5 +3617,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "btrfs-nvme-ior-latency-tail",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
