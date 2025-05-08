@@ -3672,5 +3672,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-nvme-mdtest-latency-tail",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
