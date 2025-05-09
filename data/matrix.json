@@ -3727,5 +3727,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "nvme-nvme-ior-mixed-rw",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
