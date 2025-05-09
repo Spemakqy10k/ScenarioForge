@@ -3683,5 +3683,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-ior-baseline-v2",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
