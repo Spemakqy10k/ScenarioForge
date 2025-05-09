@@ -3694,5 +3694,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-ceph-rbd-warp-latency-tail",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
