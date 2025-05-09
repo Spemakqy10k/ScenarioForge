@@ -3716,5 +3716,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-fio-baseline-r2",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
