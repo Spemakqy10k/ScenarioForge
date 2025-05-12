@@ -3782,5 +3782,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-iscsi-elbencho-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
