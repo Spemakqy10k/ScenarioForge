@@ -3859,5 +3859,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "mdraid0-nvme-mdtest-cold-cache",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
