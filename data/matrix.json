@@ -3826,5 +3826,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "xfs-raid6-ior-saturation",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
