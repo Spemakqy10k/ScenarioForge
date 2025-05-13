@@ -3870,5 +3870,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "nvme-raid6-warp-smoke-r2",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
