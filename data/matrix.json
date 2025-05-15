@@ -3947,5 +3947,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-mdtest-latency-tail",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
