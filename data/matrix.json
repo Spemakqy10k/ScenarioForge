@@ -3969,5 +3969,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "xfs-vdisk-qcow2-elbencho-saturation",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-aws"
   }
 ]
