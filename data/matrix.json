@@ -4024,5 +4024,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "zfs-vdisk-qcow2-elbencho-throughput-peak",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
