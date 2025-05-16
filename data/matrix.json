@@ -4013,5 +4013,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-warp-latency-tail-c",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
