@@ -4046,5 +4046,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-nvme-elbencho-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
