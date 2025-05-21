@@ -4090,5 +4090,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-warp-mixed-rw-r2",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
