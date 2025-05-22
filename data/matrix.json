@@ -4145,5 +4145,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-nvme-elbencho-saturation",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "saturation",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
