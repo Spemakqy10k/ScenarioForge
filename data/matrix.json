@@ -4134,5 +4134,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-nvme-elbencho-smoke-c",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
