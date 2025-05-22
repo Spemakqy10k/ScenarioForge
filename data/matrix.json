@@ -4123,5 +4123,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-nvme-warp-baseline-alt",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
