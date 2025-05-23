@@ -4178,5 +4178,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-ceph-rbd-warp-saturation",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
