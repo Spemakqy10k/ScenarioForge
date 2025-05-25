@@ -4211,5 +4211,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-raid6-elbencho-mixed-rw",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
