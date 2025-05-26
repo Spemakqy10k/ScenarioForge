@@ -4222,5 +4222,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-iscsi-fio-smoke",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
