@@ -4255,5 +4255,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "nvme-nvme-warp-throughput-peak",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
