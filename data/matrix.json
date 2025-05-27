@@ -4277,5 +4277,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "lustre-nvme-mdtest-cold-cache-v2",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
