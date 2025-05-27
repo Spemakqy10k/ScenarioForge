@@ -4266,5 +4266,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-ceph-rbd-elbencho-baseline",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
