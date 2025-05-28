@@ -4299,5 +4299,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-nvme-elbencho-saturation",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "saturation",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
