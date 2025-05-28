@@ -4310,5 +4310,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-raid6-warp-latency-tail",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
