@@ -4288,5 +4288,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-elbencho-throughput-peak",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
