@@ -4365,5 +4365,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-warp-latency-tail",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
