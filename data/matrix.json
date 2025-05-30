@@ -4354,5 +4354,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-fio-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
