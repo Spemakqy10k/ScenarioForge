@@ -4376,5 +4376,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-ceph-rbd-ior-mixed-rw",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-aws"
   }
 ]
