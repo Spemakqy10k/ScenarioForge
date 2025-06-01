@@ -4409,5 +4409,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-ior-saturation",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
