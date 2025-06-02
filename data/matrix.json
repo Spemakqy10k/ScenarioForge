@@ -4453,5 +4453,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-ceph-rbd-elbencho-latency-tail",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
