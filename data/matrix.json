@@ -4497,5 +4497,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-nvme-mdtest-smoke-x",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
