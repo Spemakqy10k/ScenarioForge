@@ -4475,5 +4475,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-iscsi-elbencho-baseline-b",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
