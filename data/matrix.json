@@ -4519,5 +4519,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-mdtest-latency-tail",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
