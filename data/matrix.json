@@ -4508,5 +4508,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "nvme-ceph-rbd-ior-smoke",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
