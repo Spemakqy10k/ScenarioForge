@@ -4530,5 +4530,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-elbencho-cold-cache",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
