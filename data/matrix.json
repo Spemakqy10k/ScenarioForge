@@ -4563,5 +4563,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-raid6-fio-cold-cache",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
