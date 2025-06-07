@@ -4596,5 +4596,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-raid6-fio-smoke",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
