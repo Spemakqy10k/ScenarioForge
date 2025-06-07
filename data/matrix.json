@@ -4607,5 +4607,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "btrfs-ceph-rbd-mdtest-saturation",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
