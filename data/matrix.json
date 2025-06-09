@@ -4618,5 +4618,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "btrfs-iscsi-elbencho-mixed-rw",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
