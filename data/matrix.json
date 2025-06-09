@@ -4640,5 +4640,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-nvme-warp-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
