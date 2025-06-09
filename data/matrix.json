@@ -4629,5 +4629,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-raid6-fio-smoke",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
