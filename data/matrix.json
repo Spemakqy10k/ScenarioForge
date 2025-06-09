@@ -4662,5 +4662,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-ceph-rbd-warp-saturation-b",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
