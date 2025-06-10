@@ -4695,5 +4695,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-nvme-elbencho-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
