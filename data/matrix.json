@@ -4706,5 +4706,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-nvme-warp-latency-tail-v2",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": null
   }
 ]
