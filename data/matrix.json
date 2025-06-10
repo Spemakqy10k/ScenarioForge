@@ -4717,5 +4717,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "ext4-nvme-ior-smoke-alt",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
