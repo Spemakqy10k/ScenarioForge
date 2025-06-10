@@ -4684,5 +4684,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-ceph-rbd-warp-cold-cache",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
