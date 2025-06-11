@@ -4728,5 +4728,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-raid6-elbencho-latency-tail",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
