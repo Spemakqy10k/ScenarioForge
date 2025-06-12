@@ -4750,5 +4750,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-nvme-elbencho-throughput-peak-r2",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
