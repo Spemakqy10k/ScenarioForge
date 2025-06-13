@@ -4783,5 +4783,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-fio-cold-cache",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
