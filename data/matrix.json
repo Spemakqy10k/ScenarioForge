@@ -4761,5 +4761,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "tmpfs-raid6-warp-smoke-v2",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
