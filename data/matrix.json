@@ -4772,5 +4772,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-ceph-rbd-elbencho-mixed-rw",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
