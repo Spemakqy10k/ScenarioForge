@@ -4805,5 +4805,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-iscsi-elbencho-smoke",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
