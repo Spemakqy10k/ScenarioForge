@@ -4794,5 +4794,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-raid6-mdtest-smoke",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
