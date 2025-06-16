@@ -4827,5 +4827,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-mdtest-saturation",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
