@@ -4816,5 +4816,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-iscsi-elbencho-saturation",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "saturation",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
