@@ -4904,5 +4904,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-nvme-warp-latency-tail-alt",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
