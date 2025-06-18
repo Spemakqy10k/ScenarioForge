@@ -4893,5 +4893,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-ior-cold-cache-r2",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
