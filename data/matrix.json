@@ -4959,5 +4959,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "btrfs-nvme-warp-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "s3-ceph"
   }
 ]
