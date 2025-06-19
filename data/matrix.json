@@ -4937,5 +4937,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-iscsi-elbencho-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
