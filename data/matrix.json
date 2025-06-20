@@ -4992,5 +4992,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-ceph-rbd-mdtest-cold-cache",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
