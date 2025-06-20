@@ -4970,5 +4970,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-fio-saturation",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
