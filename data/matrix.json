@@ -5025,5 +5025,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-raid6-warp-mixed-rw-alt",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
