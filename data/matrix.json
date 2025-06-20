@@ -4981,5 +4981,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-raid6-mdtest-cold-cache",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
