@@ -5113,5 +5113,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "mdraid0-iscsi-elbencho-latency-tail-x",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
