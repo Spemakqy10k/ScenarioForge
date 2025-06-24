@@ -5091,5 +5091,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-iscsi-elbencho-mixed-rw",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
