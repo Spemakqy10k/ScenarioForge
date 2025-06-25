@@ -5135,5 +5135,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-ceph-rbd-fio-baseline",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
