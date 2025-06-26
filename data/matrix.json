@@ -5168,5 +5168,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-raid6-warp-baseline",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
