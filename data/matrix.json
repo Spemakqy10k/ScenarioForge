@@ -5190,5 +5190,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-ior-mixed-rw-x",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
