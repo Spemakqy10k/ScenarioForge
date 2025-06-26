@@ -5179,5 +5179,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-ceph-rbd-mdtest-saturation",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
