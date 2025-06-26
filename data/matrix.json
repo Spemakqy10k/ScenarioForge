@@ -5201,5 +5201,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-elbencho-latency-tail",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
