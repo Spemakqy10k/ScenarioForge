@@ -5223,5 +5223,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-nvme-ior-baseline-v2",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
