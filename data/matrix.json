@@ -5234,5 +5234,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-mdtest-saturation",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
