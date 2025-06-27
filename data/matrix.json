@@ -5256,5 +5256,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-nvme-elbencho-baseline-x",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
