@@ -5322,5 +5322,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-iscsi-fio-mixed-rw",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
