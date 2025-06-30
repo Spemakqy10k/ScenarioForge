@@ -5333,5 +5333,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-iscsi-ior-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
