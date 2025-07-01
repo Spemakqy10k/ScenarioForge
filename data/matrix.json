@@ -5344,5 +5344,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-elbencho-latency-tail",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
