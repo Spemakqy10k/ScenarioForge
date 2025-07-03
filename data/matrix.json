@@ -5377,5 +5377,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-nvme-mdtest-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
