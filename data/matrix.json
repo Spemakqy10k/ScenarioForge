@@ -5399,5 +5399,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "xfs-iscsi-warp-baseline-v2",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
