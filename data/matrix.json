@@ -5421,5 +5421,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-ior-throughput-peak",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
