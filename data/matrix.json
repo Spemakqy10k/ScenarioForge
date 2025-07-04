@@ -5432,5 +5432,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "mdraid0-raid6-fio-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
