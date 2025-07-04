@@ -5410,5 +5410,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-nvme-fio-baseline",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
