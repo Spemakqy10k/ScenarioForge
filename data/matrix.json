@@ -5465,5 +5465,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "mdraid0-ceph-rbd-elbencho-throughput-peak",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
