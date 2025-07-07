@@ -5487,5 +5487,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-raid6-fio-mixed-rw",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
