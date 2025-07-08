@@ -5520,5 +5520,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-iscsi-ior-latency-tail-c",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
