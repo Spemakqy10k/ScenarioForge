@@ -5509,5 +5509,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-nvme-fio-cold-cache",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
