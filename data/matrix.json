@@ -5553,5 +5553,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-ceph-rbd-elbencho-smoke",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
