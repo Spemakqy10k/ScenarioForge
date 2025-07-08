@@ -5531,5 +5531,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-iscsi-fio-saturation",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
