@@ -5630,5 +5630,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-fio-throughput-peak",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
