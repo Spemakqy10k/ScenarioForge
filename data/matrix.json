@@ -5597,5 +5597,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "lustre-raid6-elbencho-cold-cache-b",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": null
   }
 ]
