@@ -5608,5 +5608,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "nvme-iscsi-fio-smoke",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
