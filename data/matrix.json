@@ -5641,5 +5641,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-elbencho-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
