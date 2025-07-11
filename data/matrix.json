@@ -5652,5 +5652,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-raid6-ior-cold-cache-x",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "cold",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
