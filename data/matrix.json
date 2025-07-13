@@ -5685,5 +5685,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "zfs-raid6-mdtest-cold-cache",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
