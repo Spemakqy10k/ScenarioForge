@@ -5718,5 +5718,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-raid6-elbencho-baseline",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
