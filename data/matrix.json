@@ -5729,5 +5729,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-nvme-ior-baseline",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
