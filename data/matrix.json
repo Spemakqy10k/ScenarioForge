@@ -5751,5 +5751,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-ceph-rbd-ior-throughput-peak-c",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
