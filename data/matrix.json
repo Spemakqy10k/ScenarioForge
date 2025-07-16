@@ -5762,5 +5762,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-iscsi-mdtest-cold-cache-r2",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
