@@ -5773,5 +5773,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "lustre-vdisk-qcow2-elbencho-baseline",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
