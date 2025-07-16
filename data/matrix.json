@@ -5806,5 +5806,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "mdraid0-raid6-elbencho-smoke",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
