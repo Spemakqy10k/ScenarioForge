@@ -5839,5 +5839,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-raid6-ior-mixed-rw-alt",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
