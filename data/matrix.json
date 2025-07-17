@@ -5872,5 +5872,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "xfs-nvme-elbencho-latency-tail",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
