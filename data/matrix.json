@@ -5850,5 +5850,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-raid6-warp-throughput-peak-r2",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
