@@ -5861,5 +5861,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-nvme-ior-mixed-rw-c",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
