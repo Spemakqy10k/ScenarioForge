@@ -5817,5 +5817,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-ceph-rbd-ior-baseline",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
