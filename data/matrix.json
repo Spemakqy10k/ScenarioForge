@@ -5894,5 +5894,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "zfs-vdisk-qcow2-elbencho-cold-cache-b",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
