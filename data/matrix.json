@@ -5927,5 +5927,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-raid6-ior-saturation-b",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
