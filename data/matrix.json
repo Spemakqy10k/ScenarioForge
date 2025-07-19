@@ -5916,5 +5916,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-ior-cold-cache",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
