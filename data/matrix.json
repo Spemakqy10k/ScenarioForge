@@ -5905,5 +5905,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-iscsi-ior-saturation",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
