@@ -5960,5 +5960,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-ceph-rbd-warp-smoke",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-aws"
   }
 ]
