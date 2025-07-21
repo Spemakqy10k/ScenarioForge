@@ -5938,5 +5938,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-raid6-fio-saturation",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
