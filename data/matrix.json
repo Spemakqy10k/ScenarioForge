@@ -6004,5 +6004,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-nvme-fio-latency-tail-v2",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
