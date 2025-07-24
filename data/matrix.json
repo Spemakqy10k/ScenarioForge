@@ -6037,5 +6037,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-elbencho-smoke",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
