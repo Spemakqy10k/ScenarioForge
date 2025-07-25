@@ -6070,5 +6070,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-raid6-fio-cold-cache",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
