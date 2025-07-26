@@ -6092,5 +6092,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-ceph-rbd-warp-mixed-rw-x",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
