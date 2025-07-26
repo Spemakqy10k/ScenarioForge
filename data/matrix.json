@@ -6081,5 +6081,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-ior-mixed-rw",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
