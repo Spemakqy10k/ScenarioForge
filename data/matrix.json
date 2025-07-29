@@ -6125,5 +6125,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-raid6-elbencho-baseline",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
