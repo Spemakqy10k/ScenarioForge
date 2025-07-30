@@ -6158,5 +6158,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "btrfs-raid6-mdtest-smoke",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
