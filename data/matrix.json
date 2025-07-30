@@ -6169,5 +6169,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-iscsi-warp-throughput-peak-x",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
