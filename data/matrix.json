@@ -6191,5 +6191,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-iscsi-mdtest-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
