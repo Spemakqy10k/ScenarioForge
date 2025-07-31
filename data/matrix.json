@@ -6180,5 +6180,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "btrfs-nvme-fio-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-aws"
   }
 ]
