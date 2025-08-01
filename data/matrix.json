@@ -6224,5 +6224,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-warp-latency-tail-b",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
