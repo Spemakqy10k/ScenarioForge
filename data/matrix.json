@@ -6246,5 +6246,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-iscsi-ior-mixed-rw",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
