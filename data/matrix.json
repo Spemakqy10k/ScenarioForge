@@ -6279,5 +6279,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-mdtest-saturation",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
