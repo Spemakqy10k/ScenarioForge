@@ -6290,5 +6290,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-ceph-rbd-fio-throughput-peak",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
