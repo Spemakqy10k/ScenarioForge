@@ -6312,5 +6312,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-iscsi-mdtest-saturation",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "saturation",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
