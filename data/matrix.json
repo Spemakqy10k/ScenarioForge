@@ -6356,5 +6356,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-iscsi-elbencho-cold-cache",
+    "filesystem": "mdraid0",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": null
   }
 ]
