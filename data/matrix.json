@@ -6389,5 +6389,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-ceph-rbd-fio-throughput-peak",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
