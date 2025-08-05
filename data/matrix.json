@@ -6400,5 +6400,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-ceph-rbd-mdtest-baseline",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
