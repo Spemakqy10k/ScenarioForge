@@ -6367,5 +6367,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "btrfs-iscsi-mdtest-smoke",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
