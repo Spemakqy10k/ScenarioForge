@@ -6422,5 +6422,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-iscsi-elbencho-latency-tail",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
