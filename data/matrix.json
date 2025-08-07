@@ -6477,5 +6477,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "btrfs-iscsi-ior-saturation",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
