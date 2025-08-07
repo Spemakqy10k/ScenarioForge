@@ -6455,5 +6455,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-raid6-ior-latency-tail",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
