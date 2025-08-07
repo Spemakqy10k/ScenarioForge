@@ -6488,5 +6488,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-raid6-ior-mixed-rw-x",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "s3-aws"
   }
 ]
