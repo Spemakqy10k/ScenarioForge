@@ -6499,5 +6499,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "lustre-raid6-fio-cold-cache",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
