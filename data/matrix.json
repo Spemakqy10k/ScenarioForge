@@ -6521,5 +6521,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "ext4-raid6-mdtest-throughput-peak",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
