@@ -6554,5 +6554,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "btrfs-raid6-warp-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
