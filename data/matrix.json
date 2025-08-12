@@ -6543,5 +6543,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-raid6-ior-throughput-peak-v2",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
