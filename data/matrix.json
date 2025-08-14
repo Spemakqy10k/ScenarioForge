@@ -6642,5 +6642,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-fio-baseline-x",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
