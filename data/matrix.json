@@ -6653,5 +6653,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "xfs-ceph-rbd-elbencho-smoke",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
