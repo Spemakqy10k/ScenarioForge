@@ -6675,5 +6675,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "lustre-raid6-warp-mixed-rw",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
