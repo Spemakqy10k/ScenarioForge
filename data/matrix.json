@@ -6631,5 +6631,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-iscsi-elbencho-throughput-peak",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
