@@ -6664,5 +6664,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-fio-mixed-rw",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
