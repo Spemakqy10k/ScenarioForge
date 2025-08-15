@@ -6686,5 +6686,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-nvme-mdtest-baseline",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
