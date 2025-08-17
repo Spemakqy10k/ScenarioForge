@@ -6697,5 +6697,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-raid6-warp-latency-tail-alt",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
