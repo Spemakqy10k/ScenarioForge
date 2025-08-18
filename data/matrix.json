@@ -6708,5 +6708,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-iscsi-warp-smoke",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
