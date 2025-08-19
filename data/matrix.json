@@ -6741,5 +6741,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-raid6-fio-baseline",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
