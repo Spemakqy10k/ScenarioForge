@@ -6763,5 +6763,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-ior-mixed-rw",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
