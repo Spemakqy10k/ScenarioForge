@@ -6785,5 +6785,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-nvme-fio-throughput-peak",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
