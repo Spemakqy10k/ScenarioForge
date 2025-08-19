@@ -6752,5 +6752,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-ceph-rbd-warp-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
