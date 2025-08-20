@@ -6796,5 +6796,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-iscsi-elbencho-cold-cache",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
