@@ -6840,5 +6840,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-iscsi-elbencho-throughput-peak-r2",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
