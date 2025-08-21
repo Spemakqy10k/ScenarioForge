@@ -6884,5 +6884,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "xfs-ceph-rbd-ior-saturation",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
