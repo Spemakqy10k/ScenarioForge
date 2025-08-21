@@ -6862,5 +6862,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-raid6-ior-baseline-x",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
