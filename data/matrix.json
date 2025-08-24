@@ -6928,5 +6928,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-iscsi-elbencho-cold-cache-b",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
