@@ -6939,5 +6939,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-raid6-mdtest-saturation",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "saturation",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
