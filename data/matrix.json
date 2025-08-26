@@ -6994,5 +6994,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "xfs-vdisk-qcow2-fio-latency-tail",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
