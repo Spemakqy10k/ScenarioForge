@@ -7005,5 +7005,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "xfs-nvme-fio-cold-cache",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
