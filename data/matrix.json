@@ -7027,5 +7027,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "lustre-iscsi-ior-cold-cache-alt",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "cold",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
