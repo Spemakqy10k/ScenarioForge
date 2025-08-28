@@ -7016,5 +7016,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-nvme-warp-mixed-rw",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
