@@ -7038,5 +7038,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-mdtest-mixed-rw",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
