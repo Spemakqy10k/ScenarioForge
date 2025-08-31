@@ -7071,5 +7071,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-warp-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
