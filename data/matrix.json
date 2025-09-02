@@ -7137,5 +7137,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-raid6-mdtest-baseline",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
