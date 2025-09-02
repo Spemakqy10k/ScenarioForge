@@ -7093,5 +7093,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-iscsi-ior-baseline",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
