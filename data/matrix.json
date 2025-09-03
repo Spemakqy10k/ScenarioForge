@@ -7181,5 +7181,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "zfs-iscsi-ior-latency-tail-b",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
