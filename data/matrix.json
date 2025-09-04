@@ -7192,5 +7192,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-iscsi-warp-cold-cache",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
