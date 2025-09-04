@@ -7214,5 +7214,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-iscsi-ior-latency-tail-c",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
