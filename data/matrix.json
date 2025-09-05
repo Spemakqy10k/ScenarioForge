@@ -7258,5 +7258,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "ext4-nvme-fio-throughput-peak-v2",
+    "filesystem": "ext4",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
