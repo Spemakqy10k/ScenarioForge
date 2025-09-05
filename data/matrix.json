@@ -7247,5 +7247,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "ext4-raid6-mdtest-mixed-rw",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "mixed",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
