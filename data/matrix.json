@@ -7324,5 +7324,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-raid6-fio-mixed-rw-v2",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
