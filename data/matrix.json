@@ -7291,5 +7291,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-iscsi-mdtest-smoke",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "smoke",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
