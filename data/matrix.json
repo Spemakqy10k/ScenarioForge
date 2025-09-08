@@ -7335,5 +7335,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-fio-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
