@@ -7357,5 +7357,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-raid6-fio-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
