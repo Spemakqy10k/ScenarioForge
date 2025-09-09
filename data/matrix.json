@@ -7368,5 +7368,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-nvme-elbencho-baseline-x",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
