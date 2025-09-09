@@ -7379,5 +7379,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-nvme-fio-baseline",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "baseline",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
