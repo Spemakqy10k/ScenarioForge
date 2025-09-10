@@ -7390,5 +7390,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-ceph-rbd-fio-saturation-c",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
