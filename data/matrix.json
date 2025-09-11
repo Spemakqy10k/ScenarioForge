@@ -7412,5 +7412,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "nvme-ceph-rbd-mdtest-mixed-rw",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
