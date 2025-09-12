@@ -7456,5 +7456,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-warp-smoke-c",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
