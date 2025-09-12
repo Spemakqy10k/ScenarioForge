@@ -7467,5 +7467,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-nvme-mdtest-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
