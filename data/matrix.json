@@ -7533,5 +7533,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-iscsi-elbencho-mixed-rw-x",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
