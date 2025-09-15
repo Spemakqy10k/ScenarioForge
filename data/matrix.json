@@ -7544,5 +7544,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-nvme-fio-cold-cache-b",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
