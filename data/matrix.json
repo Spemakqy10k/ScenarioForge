@@ -7577,5 +7577,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-iscsi-elbencho-latency-tail",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
