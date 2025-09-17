@@ -7610,5 +7610,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-nvme-warp-cold-cache",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
