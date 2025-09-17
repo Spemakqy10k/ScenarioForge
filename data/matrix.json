@@ -7632,5 +7632,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-ceph-rbd-mdtest-latency-tail",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
