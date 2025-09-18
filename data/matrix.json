@@ -7654,5 +7654,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-ceph-rbd-warp-baseline-alt",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
