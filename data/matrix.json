@@ -7687,5 +7687,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-nvme-ior-smoke",
+    "filesystem": "nvme",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
