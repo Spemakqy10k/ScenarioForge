@@ -7676,5 +7676,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-nvme-fio-throughput-peak-c",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
