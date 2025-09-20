@@ -7709,5 +7709,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "nvme-ceph-rbd-warp-saturation",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
