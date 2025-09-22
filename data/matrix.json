@@ -7742,5 +7742,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-raid6-mdtest-cold-cache-r2",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
