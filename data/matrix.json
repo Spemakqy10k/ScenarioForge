@@ -7764,5 +7764,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-fio-throughput-peak",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
