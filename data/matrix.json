@@ -7753,5 +7753,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-ior-smoke",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
