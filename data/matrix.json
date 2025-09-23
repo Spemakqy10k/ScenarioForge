@@ -7808,5 +7808,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-ceph-rbd-elbencho-mixed-rw",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "elbencho",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
