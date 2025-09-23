@@ -7797,5 +7797,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-nvme-fio-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
