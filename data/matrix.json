@@ -7940,5 +7940,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-nvme-fio-mixed-rw",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": null
   }
 ]
