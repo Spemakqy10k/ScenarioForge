@@ -7896,5 +7896,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-raid6-ior-smoke",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
