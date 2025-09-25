@@ -7907,5 +7907,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-raid6-elbencho-cold-cache",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
