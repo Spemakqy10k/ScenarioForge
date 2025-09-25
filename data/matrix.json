@@ -7918,5 +7918,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-ceph-rbd-ior-latency-tail-v2",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
