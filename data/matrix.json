@@ -7973,5 +7973,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-iscsi-mdtest-mixed-rw",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
