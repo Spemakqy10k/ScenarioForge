@@ -7995,5 +7995,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "btrfs-ceph-rbd-mdtest-mixed-rw-alt",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
