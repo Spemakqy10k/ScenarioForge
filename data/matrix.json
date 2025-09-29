@@ -8006,5 +8006,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-iscsi-ior-smoke",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
