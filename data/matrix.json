@@ -8028,5 +8028,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-nvme-ior-saturation",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "s3-aws"
   }
 ]
