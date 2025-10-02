@@ -8061,5 +8061,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "tmpfs-nvme-ior-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "cold",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
