@@ -8072,5 +8072,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-nvme-ior-latency-tail-alt",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
