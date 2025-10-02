@@ -8083,5 +8083,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "xfs-nvme-mdtest-latency-tail",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
