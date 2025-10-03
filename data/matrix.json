@@ -8116,5 +8116,16 @@
     "block_size": "16k",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-ceph-rbd-fio-saturation-r2",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
