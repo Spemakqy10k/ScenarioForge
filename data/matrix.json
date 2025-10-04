@@ -8138,5 +8138,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-fio-smoke",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
