@@ -8215,5 +8215,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-ceph-rbd-mdtest-smoke-r2",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
