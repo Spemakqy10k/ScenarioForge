@@ -8182,5 +8182,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "mdraid0-ceph-rbd-fio-smoke-b",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
