@@ -8193,5 +8193,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "mdraid0-ceph-rbd-mdtest-throughput-peak",
+    "filesystem": "mdraid0",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "swift"
   }
 ]
