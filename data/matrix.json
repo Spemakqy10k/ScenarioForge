@@ -8237,5 +8237,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-raid6-warp-latency-tail",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
