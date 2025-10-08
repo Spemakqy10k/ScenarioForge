@@ -8259,5 +8259,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-raid6-elbencho-smoke",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
