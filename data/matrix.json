@@ -8303,5 +8303,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "ext4-ceph-rbd-fio-baseline",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
