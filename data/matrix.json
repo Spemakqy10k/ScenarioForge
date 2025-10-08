@@ -8281,5 +8281,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-ior-saturation",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
