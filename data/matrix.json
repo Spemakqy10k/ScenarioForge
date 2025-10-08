@@ -8292,5 +8292,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-nvme-ior-cold-cache",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": null
   }
 ]
