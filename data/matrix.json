@@ -8325,5 +8325,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "zfs-ceph-rbd-ior-throughput-peak",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
