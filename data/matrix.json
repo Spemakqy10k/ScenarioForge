@@ -8314,5 +8314,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "mdraid0-vdisk-qcow2-ior-latency-tail",
+    "filesystem": "mdraid0",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
