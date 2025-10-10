@@ -8336,5 +8336,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-nvme-mdtest-throughput-peak-alt",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
