@@ -8347,5 +8347,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "nvme-ceph-rbd-fio-smoke",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
