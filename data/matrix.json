@@ -8369,5 +8369,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "nvme-raid6-elbencho-cold-cache",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
