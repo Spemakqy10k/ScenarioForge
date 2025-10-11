@@ -8380,5 +8380,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-ceph-rbd-warp-mixed-rw",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
