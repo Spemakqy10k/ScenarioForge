@@ -8468,5 +8468,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-warp-cold-cache",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
