@@ -8446,5 +8446,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-ceph-rbd-mdtest-mixed-rw",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
