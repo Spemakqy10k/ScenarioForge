@@ -8457,5 +8457,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "mdraid0-nvme-elbencho-smoke",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
