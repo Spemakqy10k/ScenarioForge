@@ -8490,5 +8490,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-ceph-rbd-warp-smoke",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
