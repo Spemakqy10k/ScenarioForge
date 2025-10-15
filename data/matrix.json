@@ -8501,5 +8501,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-mdtest-latency-tail",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
