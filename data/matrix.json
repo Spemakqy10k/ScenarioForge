@@ -8578,5 +8578,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-iscsi-elbencho-saturation",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "saturation",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
