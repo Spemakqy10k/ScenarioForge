@@ -8556,5 +8556,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-iscsi-warp-saturation",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "saturation",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "s3-ceph"
   }
 ]
