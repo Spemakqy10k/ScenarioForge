@@ -8589,5 +8589,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-iscsi-ior-saturation-v2",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "saturation",
+    "threads": 64,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": null
   }
 ]
