@@ -8611,5 +8611,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "zfs-iscsi-mdtest-mixed-rw",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
