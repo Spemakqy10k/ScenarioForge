@@ -8721,5 +8721,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-raid6-mdtest-baseline",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
