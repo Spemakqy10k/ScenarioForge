@@ -8754,5 +8754,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "btrfs-ceph-rbd-ior-saturation",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
