@@ -8765,5 +8765,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-fio-baseline-alt",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
