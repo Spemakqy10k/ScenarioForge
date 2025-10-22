@@ -8776,5 +8776,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-elbencho-cold-cache-b",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
