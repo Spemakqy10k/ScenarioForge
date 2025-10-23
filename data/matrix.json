@@ -8798,5 +8798,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "xfs-ceph-rbd-mdtest-baseline",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
