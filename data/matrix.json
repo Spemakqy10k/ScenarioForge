@@ -8842,5 +8842,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-nvme-warp-latency-tail-v2",
+    "filesystem": "lustre",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "1m",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
