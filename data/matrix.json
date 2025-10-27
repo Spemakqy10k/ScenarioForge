@@ -8875,5 +8875,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-raid6-mdtest-baseline",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
