@@ -8853,5 +8853,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "xfs-ceph-rbd-warp-baseline",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 1,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
