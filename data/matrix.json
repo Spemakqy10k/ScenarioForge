@@ -8864,5 +8864,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-raid6-ior-baseline-b",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
