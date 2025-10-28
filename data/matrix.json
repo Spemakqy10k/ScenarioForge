@@ -8897,5 +8897,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "xfs-raid6-elbencho-throughput-peak",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 1,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
