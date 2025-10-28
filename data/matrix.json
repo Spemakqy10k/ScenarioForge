@@ -8886,5 +8886,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-nvme-warp-cold-cache",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "cold",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
