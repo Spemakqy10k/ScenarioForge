@@ -8963,5 +8963,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-nvme-elbencho-mixed-rw",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
