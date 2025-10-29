@@ -8908,5 +8908,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-nvme-warp-smoke-b",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
