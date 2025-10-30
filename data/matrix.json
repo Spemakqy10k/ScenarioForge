@@ -8985,5 +8985,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-raid6-warp-throughput-peak-c",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "throughput",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
