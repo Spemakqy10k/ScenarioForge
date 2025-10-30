@@ -8974,5 +8974,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-raid6-elbencho-latency-tail-r2",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "latency",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
