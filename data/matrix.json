@@ -8996,5 +8996,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-fio-throughput-peak-alt",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 1,
+    "object_store": "azure-blob"
   }
 ]
