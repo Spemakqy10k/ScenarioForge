@@ -9018,5 +9018,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "xfs-iscsi-fio-baseline",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "baseline",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
