@@ -9062,5 +9062,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-ceph-rbd-ior-baseline",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
