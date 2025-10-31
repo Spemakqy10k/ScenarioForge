@@ -9029,5 +9029,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-raid6-mdtest-throughput-peak-r2",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "throughput",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
