@@ -9084,5 +9084,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-raid6-mdtest-cold-cache",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "cold",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-minio"
   }
 ]
