@@ -9117,5 +9117,16 @@
     "block_size": "4m",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-iscsi-elbencho-saturation-x",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "saturation",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
