@@ -9106,5 +9106,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-warp-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
