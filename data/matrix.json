@@ -9183,5 +9183,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-raid6-ior-throughput-peak-c",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "throughput",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-ceph"
   }
 ]
