@@ -9205,5 +9205,16 @@
     "block_size": "64k",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "btrfs-raid6-ior-baseline",
+    "filesystem": "btrfs",
+    "block": "raid6",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
