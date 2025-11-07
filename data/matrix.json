@@ -9249,5 +9249,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "xfs-vdisk-qcow2-warp-baseline",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
