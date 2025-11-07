@@ -9238,5 +9238,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-elbencho-throughput-peak",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
