@@ -9337,5 +9337,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-mdtest-latency-tail-r2",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
