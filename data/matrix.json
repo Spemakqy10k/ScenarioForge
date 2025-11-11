@@ -9370,5 +9370,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "ext4-iscsi-ior-baseline-v2",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
