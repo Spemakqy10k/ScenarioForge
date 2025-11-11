@@ -9403,5 +9403,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "ext4-ceph-rbd-mdtest-baseline-r2",
+    "filesystem": "ext4",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "s3-ceph"
   }
 ]
