@@ -9359,5 +9359,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-warp-latency-tail",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
