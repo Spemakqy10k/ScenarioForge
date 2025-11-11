@@ -9414,5 +9414,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-warp-saturation",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "warp",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
