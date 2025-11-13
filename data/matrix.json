@@ -9480,5 +9480,16 @@
     "block_size": "4m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "lustre-ceph-rbd-mdtest-baseline-b",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 32,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
