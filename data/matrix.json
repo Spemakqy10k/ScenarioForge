@@ -9524,5 +9524,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-raid6-fio-smoke",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
