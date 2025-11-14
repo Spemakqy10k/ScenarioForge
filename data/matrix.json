@@ -9535,5 +9535,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-nvme-mdtest-latency-tail-v2",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
