@@ -9546,5 +9546,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "mdraid0-raid6-warp-cold-cache",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "cold",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
