@@ -9590,5 +9590,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-ceph-rbd-warp-mixed-rw-c",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
