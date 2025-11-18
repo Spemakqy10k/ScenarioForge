@@ -9634,5 +9634,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-iscsi-elbencho-mixed-rw",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 16,
+    "block_size": "4m",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
