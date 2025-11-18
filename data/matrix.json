@@ -9601,5 +9601,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "tmpfs-raid6-elbencho-baseline-r2",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
