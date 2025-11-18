@@ -9612,5 +9612,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-raid6-fio-saturation",
+    "filesystem": "tmpfs",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
