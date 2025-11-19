@@ -9667,5 +9667,16 @@
     "block_size": "4m",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "lustre-iscsi-mdtest-latency-tail",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
