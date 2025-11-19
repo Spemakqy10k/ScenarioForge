@@ -9645,5 +9645,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": null
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-ior-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 4,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
