@@ -9700,5 +9700,16 @@
     "block_size": "16k",
     "io_depth": 4,
     "object_store": null
+  },
+  {
+    "id": "ext4-iscsi-fio-saturation",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "saturation",
+    "threads": 4,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": null
   }
 ]
