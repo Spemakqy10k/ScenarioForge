@@ -9689,5 +9689,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": null
+  },
+  {
+    "id": "ext4-iscsi-warp-smoke-x",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": null
   }
 ]
