@@ -9744,5 +9744,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "ext4-iscsi-ior-mixed-rw-v2",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
