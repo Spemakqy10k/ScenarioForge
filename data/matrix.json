@@ -9755,5 +9755,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-mdtest-cold-cache",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "gcs"
   }
 ]
