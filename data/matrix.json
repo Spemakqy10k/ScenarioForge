@@ -9799,5 +9799,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-elbencho-mixed-rw",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
