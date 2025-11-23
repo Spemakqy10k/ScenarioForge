@@ -9766,5 +9766,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-iscsi-fio-latency-tail-v2",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "gcs"
   }
 ]
