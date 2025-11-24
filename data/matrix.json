@@ -9832,5 +9832,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-vdisk-qcow2-fio-throughput-peak",
+    "filesystem": "lustre",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "swift"
   }
 ]
