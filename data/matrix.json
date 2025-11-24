@@ -9821,5 +9821,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-ceph-rbd-fio-latency-tail",
+    "filesystem": "zfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-ceph"
   }
 ]
