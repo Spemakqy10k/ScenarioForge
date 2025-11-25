@@ -9898,5 +9898,16 @@
     "block_size": "1m",
     "io_depth": 4,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-elbencho-latency-tail-r2",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 128,
+    "object_store": "swift"
   }
 ]
