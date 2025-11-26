@@ -9942,5 +9942,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "ext4-iscsi-warp-baseline",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 4,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
