@@ -9931,5 +9931,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "xfs-raid6-elbencho-baseline-alt",
+    "filesystem": "xfs",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
