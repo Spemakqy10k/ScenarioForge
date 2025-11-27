@@ -9975,5 +9975,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-nvme-ior-throughput-peak",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "throughput",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
