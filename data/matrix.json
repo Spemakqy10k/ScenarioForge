@@ -10008,5 +10008,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-fio-cold-cache",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
