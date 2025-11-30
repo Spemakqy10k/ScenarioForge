@@ -10030,5 +10030,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-raid6-elbencho-throughput-peak",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "throughput",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
