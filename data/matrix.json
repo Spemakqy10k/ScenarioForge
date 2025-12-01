@@ -10063,5 +10063,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "gcs"
+  },
+  {
+    "id": "tmpfs-nvme-elbencho-mixed-rw-r2",
+    "filesystem": "tmpfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 1,
+    "block_size": "4m",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
