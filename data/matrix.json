@@ -10041,5 +10041,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-raid6-warp-baseline-c",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": "s3-minio"
   }
 ]
