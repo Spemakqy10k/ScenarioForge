@@ -10129,5 +10129,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-ceph-rbd-mdtest-smoke",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "mdtest",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "gcs"
   }
 ]
