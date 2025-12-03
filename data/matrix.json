@@ -10107,5 +10107,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "btrfs-nvme-ior-cold-cache",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "cold",
+    "threads": 2,
+    "block_size": "4m",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
