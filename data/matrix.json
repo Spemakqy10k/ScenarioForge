@@ -10151,5 +10151,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-ceph-rbd-warp-cold-cache-b",
+    "filesystem": "tmpfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "warp",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
