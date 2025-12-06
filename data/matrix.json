@@ -10173,5 +10173,16 @@
     "block_size": "16k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-vdisk-qcow2-elbencho-throughput-peak",
+    "filesystem": "ext4",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 16,
+    "object_store": "s3-aws"
   }
 ]
