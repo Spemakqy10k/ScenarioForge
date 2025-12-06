@@ -10206,5 +10206,16 @@
     "block_size": "1m",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "btrfs-ceph-rbd-ior-throughput-peak-r2",
+    "filesystem": "btrfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 1,
+    "object_store": "s3-ceph"
   }
 ]
