@@ -10184,5 +10184,16 @@
     "block_size": "64k",
     "io_depth": 16,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "nvme-raid6-fio-mixed-rw",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "mixed",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-aws"
   }
 ]
