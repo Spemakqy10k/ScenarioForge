@@ -10217,5 +10217,16 @@
     "block_size": "4m",
     "io_depth": 1,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-raid6-fio-smoke-v2",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "s3-ceph"
   }
 ]
