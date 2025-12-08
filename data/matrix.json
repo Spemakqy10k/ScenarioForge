@@ -10228,5 +10228,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-raid6-warp-cold-cache",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "cold",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
