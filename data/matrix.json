@@ -10272,5 +10272,16 @@
     "block_size": "4k",
     "io_depth": 128,
     "object_store": null
+  },
+  {
+    "id": "ext4-iscsi-elbencho-cold-cache-v2",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "swift"
   }
 ]
