@@ -10250,5 +10250,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "mdraid0-raid6-fio-cold-cache-v2",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-minio"
   }
 ]
