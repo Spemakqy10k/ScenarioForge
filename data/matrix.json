@@ -10261,5 +10261,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "mdraid0-raid6-warp-smoke-b",
+    "filesystem": "mdraid0",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 128,
+    "object_store": null
   }
 ]
