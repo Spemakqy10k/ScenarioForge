@@ -10283,5 +10283,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "lustre-raid6-warp-mixed-rw-r2",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 4,
+    "block_size": "4k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
