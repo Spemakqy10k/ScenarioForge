@@ -10294,5 +10294,16 @@
     "block_size": "4k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "xfs-iscsi-ior-smoke",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "s3-ceph"
   }
 ]
