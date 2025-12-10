@@ -10327,5 +10327,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "swift"
+  },
+  {
+    "id": "nvme-ceph-rbd-fio-cold-cache",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": null
   }
 ]
