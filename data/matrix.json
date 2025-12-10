@@ -10305,5 +10305,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "btrfs-nvme-warp-mixed-rw",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "warp",
+    "profile": "mixed",
+    "threads": 2,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "s3-minio"
   }
 ]
