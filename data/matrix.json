@@ -10349,5 +10349,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "nvme-raid6-mdtest-latency-tail",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "azure-blob"
   }
 ]
