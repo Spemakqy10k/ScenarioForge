@@ -10360,5 +10360,16 @@
     "block_size": "1m",
     "io_depth": 64,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "xfs-nvme-fio-cold-cache-x",
+    "filesystem": "xfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "cold",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
