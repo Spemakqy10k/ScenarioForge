@@ -10338,5 +10338,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": null
+  },
+  {
+    "id": "tmpfs-iscsi-warp-smoke",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "smoke",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
