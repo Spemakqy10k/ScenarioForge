@@ -10371,5 +10371,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-vdisk-qcow2-mdtest-throughput-peak-x",
+    "filesystem": "btrfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 64,
+    "block_size": "16k",
+    "io_depth": 32,
+    "object_store": null
   }
 ]
