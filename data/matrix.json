@@ -10404,5 +10404,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "btrfs-iscsi-elbencho-baseline",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 4,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
