@@ -10393,5 +10393,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "lustre-iscsi-mdtest-baseline",
+    "filesystem": "lustre",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
