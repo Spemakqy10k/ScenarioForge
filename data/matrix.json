@@ -10437,5 +10437,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "nvme-vdisk-qcow2-elbencho-mixed-rw-alt",
+    "filesystem": "nvme",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
