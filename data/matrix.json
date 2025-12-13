@@ -10426,5 +10426,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "lustre-ceph-rbd-ior-baseline-b",
+    "filesystem": "lustre",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "s3-aws"
   }
 ]
