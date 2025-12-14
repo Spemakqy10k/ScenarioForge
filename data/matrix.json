@@ -10448,5 +10448,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "btrfs-nvme-fio-smoke-alt",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "fio",
+    "profile": "smoke",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
