@@ -10459,5 +10459,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-iscsi-mdtest-latency-tail",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 64,
+    "block_size": "4k",
+    "io_depth": 64,
+    "object_store": "gcs"
   }
 ]
