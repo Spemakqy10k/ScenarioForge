@@ -10503,5 +10503,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "mdraid0-nvme-ior-smoke-c",
+    "filesystem": "mdraid0",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "smoke",
+    "threads": 8,
+    "block_size": "16k",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
