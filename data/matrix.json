@@ -10547,5 +10547,16 @@
     "block_size": "16k",
     "io_depth": 128,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "xfs-ceph-rbd-ior-latency-tail",
+    "filesystem": "xfs",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "ior",
+    "threads": 32,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-minio"
   }
 ]
