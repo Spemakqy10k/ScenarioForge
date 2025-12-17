@@ -10558,5 +10558,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "nvme-raid6-elbencho-mixed-rw-b",
+    "filesystem": "nvme",
+    "block": "raid6",
+    "tool": "elbencho",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
