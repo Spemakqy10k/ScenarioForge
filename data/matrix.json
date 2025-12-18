@@ -10624,5 +10624,16 @@
     "block_size": "4m",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "zfs-raid6-mdtest-baseline-alt",
+    "filesystem": "zfs",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "baseline",
+    "threads": 1,
+    "block_size": "64k",
+    "io_depth": 32,
+    "object_store": "swift"
   }
 ]
