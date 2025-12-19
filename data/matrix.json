@@ -10635,5 +10635,16 @@
     "block_size": "64k",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-mdtest-throughput-peak",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 32,
+    "block_size": "1m",
+    "io_depth": 32,
+    "object_store": "azure-blob"
   }
 ]
