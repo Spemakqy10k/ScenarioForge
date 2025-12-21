@@ -10679,5 +10679,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": null
+  },
+  {
+    "id": "ext4-raid6-fio-throughput-peak",
+    "filesystem": "ext4",
+    "block": "raid6",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 2,
+    "block_size": "1m",
+    "io_depth": 1,
+    "object_store": "swift"
   }
 ]
