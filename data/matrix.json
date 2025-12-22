@@ -10690,5 +10690,16 @@
     "block_size": "1m",
     "io_depth": 1,
     "object_store": "swift"
+  },
+  {
+    "id": "btrfs-nvme-ior-latency-tail-b",
+    "filesystem": "btrfs",
+    "block": "nvme",
+    "tool": "ior",
+    "profile": "latency",
+    "threads": 2,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "s3-aws"
   }
 ]
