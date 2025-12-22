@@ -10712,5 +10712,16 @@
     "block_size": "64k",
     "io_depth": 4,
     "object_store": "gcs"
+  },
+  {
+    "id": "xfs-vdisk-qcow2-mdtest-latency-tail-alt",
+    "filesystem": "xfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "mdtest",
+    "threads": 2,
+    "block_size": "16k",
+    "io_depth": 16,
+    "object_store": "s3-minio"
   }
 ]
