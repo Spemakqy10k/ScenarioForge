@@ -10701,5 +10701,16 @@
     "block_size": "4k",
     "io_depth": 4,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-vdisk-qcow2-fio-latency-tail-x",
+    "filesystem": "tmpfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "64k",
+    "io_depth": 4,
+    "object_store": "gcs"
   }
 ]
