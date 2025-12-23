@@ -10734,5 +10734,16 @@
     "block_size": "64k",
     "io_depth": 128,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-elbencho-latency-tail",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "elbencho",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
