@@ -10723,5 +10723,16 @@
     "block_size": "16k",
     "io_depth": 16,
     "object_store": "s3-minio"
+  },
+  {
+    "id": "lustre-raid6-mdtest-saturation",
+    "filesystem": "lustre",
+    "block": "raid6",
+    "tool": "mdtest",
+    "profile": "saturation",
+    "threads": 8,
+    "block_size": "64k",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
