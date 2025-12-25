@@ -10800,5 +10800,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-ceph"
+  },
+  {
+    "id": "zfs-vdisk-qcow2-ior-baseline",
+    "filesystem": "zfs",
+    "block": "vdisk",
+    "tool": "qcow2",
+    "profile": "ior",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 16,
+    "object_store": "azure-blob"
   }
 ]
