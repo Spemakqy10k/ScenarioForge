@@ -10844,5 +10844,16 @@
     "block_size": "4k",
     "io_depth": 32,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "zfs-iscsi-ior-baseline-b",
+    "filesystem": "zfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 64,
+    "block_size": "64k",
+    "io_depth": 64,
+    "object_store": "s3-aws"
   }
 ]
