@@ -10811,5 +10811,16 @@
     "block_size": "4k",
     "io_depth": 16,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "xfs-iscsi-warp-saturation",
+    "filesystem": "xfs",
+    "block": "iscsi",
+    "tool": "warp",
+    "profile": "saturation",
+    "threads": 1,
+    "block_size": "16k",
+    "io_depth": 128,
+    "object_store": "azure-blob"
   }
 ]
