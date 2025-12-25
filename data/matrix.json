@@ -10833,5 +10833,16 @@
     "block_size": "64k",
     "io_depth": 64,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "tmpfs-iscsi-ior-baseline-c",
+    "filesystem": "tmpfs",
+    "block": "iscsi",
+    "tool": "ior",
+    "profile": "baseline",
+    "threads": 8,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "s3-aws"
   }
 ]
