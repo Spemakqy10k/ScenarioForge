@@ -10866,5 +10866,16 @@
     "block_size": "1m",
     "io_depth": 32,
     "object_store": "azure-blob"
+  },
+  {
+    "id": "nvme-ceph-rbd-fio-mixed-rw",
+    "filesystem": "nvme",
+    "block": "ceph",
+    "tool": "rbd",
+    "profile": "fio",
+    "threads": 16,
+    "block_size": "4k",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
