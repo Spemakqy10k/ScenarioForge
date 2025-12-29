@@ -10932,5 +10932,16 @@
     "block_size": "4m",
     "io_depth": 32,
     "object_store": "swift"
+  },
+  {
+    "id": "nvme-iscsi-mdtest-latency-tail-alt",
+    "filesystem": "nvme",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "latency",
+    "threads": 8,
+    "block_size": "4m",
+    "io_depth": 32,
+    "object_store": "s3-ceph"
   }
 ]
