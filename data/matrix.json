@@ -10965,5 +10965,16 @@
     "block_size": "1m",
     "io_depth": 16,
     "object_store": "gcs"
+  },
+  {
+    "id": "zfs-nvme-elbencho-baseline-v2",
+    "filesystem": "zfs",
+    "block": "nvme",
+    "tool": "elbencho",
+    "profile": "baseline",
+    "threads": 16,
+    "block_size": "16k",
+    "io_depth": 1,
+    "object_store": "s3-aws"
   }
 ]
