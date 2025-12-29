@@ -10954,5 +10954,16 @@
     "block_size": "4k",
     "io_depth": 64,
     "object_store": "swift"
+  },
+  {
+    "id": "btrfs-iscsi-fio-throughput-peak",
+    "filesystem": "btrfs",
+    "block": "iscsi",
+    "tool": "fio",
+    "profile": "throughput",
+    "threads": 16,
+    "block_size": "1m",
+    "io_depth": 16,
+    "object_store": "gcs"
   }
 ]
