@@ -10976,5 +10976,16 @@
     "block_size": "16k",
     "io_depth": 1,
     "object_store": "s3-aws"
+  },
+  {
+    "id": "ext4-iscsi-mdtest-mixed-rw-b",
+    "filesystem": "ext4",
+    "block": "iscsi",
+    "tool": "mdtest",
+    "profile": "mixed",
+    "threads": 32,
+    "block_size": "4k",
+    "io_depth": 4,
+    "object_store": "azure-blob"
   }
 ]
